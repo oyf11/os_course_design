@@ -1,0 +1,18 @@
+# 编译生成的文件
+*.o
+*.ko
+*.mod
+*.mod.c
+*.order
+*.symvers
+*.cmd
+.module-common.o
+Module.symvers
+modules.order
+
+# 编译临时目录
+*.tmp
+*.swp
+
+# 可执行文件（如果有）
+*.exe
